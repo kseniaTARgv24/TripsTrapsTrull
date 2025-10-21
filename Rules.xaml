@@ -1,0 +1,24 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TripsTrapsTrull.Rules"
+             Title="Rules">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="15">
+
+            <Label Text="Tic-Tac-Toe" FontSize="24" FontAttributes="Bold" />
+
+            <Label Text="Rules:" FontSize="20" />
+
+            <Label Text="1. The game board is a 3x3 grid." />
+            <Label Text="2. Two players use the symbols X and O." />
+            <Label Text="3. Players take turns making their moves." />
+            <Label Text="4. The winner is the first to get 3 in a row (horizontally, vertically, or diagonally)." />
+            <Label Text="5. If all squares are filled and no one wins, it’s a draw." />
+
+            <Button Text="Back" Clicked="OnBackClicked" HorizontalOptions="Center" />
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

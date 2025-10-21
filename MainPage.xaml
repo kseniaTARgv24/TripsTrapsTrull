@@ -1,0 +1,89 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TripsTrapsTrull.MainPage"
+             Title="Tic Tac Toe"
+             BackgroundColor="#f2f2f2">
+
+    <VerticalStackLayout Padding="25" Spacing="20" VerticalOptions="Center">
+
+       
+        <HorizontalStackLayout Spacing="15" HorizontalOptions="Center">
+            <Button x:Name="newGameButton"
+                    Text="New Game"
+                    Clicked="OnNewGameClicked"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Padding="12,8"
+                    />
+
+            <Button x:Name="whoStartsButton"
+                    Text="Who Starts?"
+                    Clicked="OnWhoStartsClicked"
+                    BackgroundColor="#2196F3"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Padding="12,8" />
+
+            <Button Text="Rules"
+                    Clicked="OnRulesClicked"
+                    BackgroundColor="#FF9800"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Padding="12,8" />
+        </HorizontalStackLayout>
+
+        
+        <Frame BackgroundColor="White"
+               BorderColor="#cccccc"
+               CornerRadius="15"
+               Padding="10"
+               HasShadow="True"
+               HorizontalOptions="Center">
+            <Label x:Name="scoreLabel"
+                   Text="X: 0 | O: 0"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="#333"
+                   HorizontalOptions="Center" />
+        </Frame>
+
+      
+        <Frame BackgroundColor="White"
+               BorderColor="#cccccc"
+               CornerRadius="20"
+               Padding="15"
+               HasShadow="True"
+               HorizontalOptions="Center"
+               VerticalOptions="Center">
+            <Grid x:Name="GameGrid"
+                  RowSpacing="5"
+                  ColumnSpacing="5"
+                  VerticalOptions="CenterAndExpand"
+                  HorizontalOptions="CenterAndExpand"
+                  HeightRequest="300"
+                  WidthRequest="300">
+            </Grid>
+        </Frame>
+
+      
+        <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+            <Button Text="Play with bot/human"
+                    Clicked="OnPlayWithBotClicked"
+                    BackgroundColor="#9C27B0"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="220"
+                    Padding="12,8" />
+
+            <Button Text="Reset statistics"
+                    Clicked="OnResetStatsClicked"
+                    BackgroundColor="#E91E63"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="220"
+                    Padding="12,8" />
+        </VerticalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>
